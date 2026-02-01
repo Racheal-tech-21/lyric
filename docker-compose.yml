@@ -1,8 +1,10 @@
 services:
   api:
     build: .
-    container_name: lyric_api
+    container_name: autodeployx_api
     ports:
       - "8000:8000"
-    restart: always
+    restart: "no"  # we will control restart manually for rollback
+    labels:
+      version: "1.0.0"  # will update dynamically
 
