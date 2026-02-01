@@ -1,0 +1,8 @@
+services:
+  api:
+    build: .
+    container_name: lyric_api
+    ports:
+      - "8000:8000"
+    restart: always
+
